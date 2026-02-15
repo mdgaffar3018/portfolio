@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammed Gaffar | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Mohammed Gaffar — Class 12 Computer Science student passionate about Python and creative problem solving." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">Gaffar<span class="dot">.</span></a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-hamburger">
+            <span></span><span></span><span></span>
+        </label>
+        <ul class="nav-links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <p class="hero-greeting">Hi, I'm</p>
+            <h1 class="hero-name">Mohammed Gaffar</h1>
+            <p class="hero-tagline">I build things with code.</p>
+            <p class="hero-description">
+                Class 12 Computer Science student passionate about Python and creative problem solving.
+            </p>
+            <div class="hero-buttons">
+                <a href="#work" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SELECTED WORK ═══════════════════ -->
+    <section class="section projects" id="work">
+        <div class="container">
+            <h2 class="section-title">Selected Work</h2>
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-image" style="--accent: #6c63ff;">
+                        <span class="project-emoji">💰</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Finance Tracker — Desktop App</h3>
+                        <p>Python app using SQL + PyQt6 GUI to track personal finances.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>SQL</span><span>PyQt6</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image" style="--accent: #00c9a7;">
+                        <span class="project-emoji">🌐</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Finance Tracker — Web App</h3>
+                        <p>Flask-based finance app integrating backend logic with HTML/CSS front end.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SKILLS ═══════════════════ -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 90%;"></div>
+                    </div>
+                    <span class="skill-pct">90%</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML</h3>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 85%;"></div>
+                    </div>
+                    <span class="skill-pct">85%</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS</h3>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 80%;"></div>
+                    </div>
+                    <span class="skill-pct">80%</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>SQL</h3>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 82%;"></div>
+                    </div>
+                    <span class="skill-pct">82%</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>VS Code</h3>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 88%;"></div>
+                    </div>
+                    <span class="skill-pct">88%</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">📦</div>
+                    <h3>Git &amp; GitHub</h3>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 60%;"></div>
+                    </div>
+                    <span class="skill-pct">Learning</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT ═══════════════════ -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-info-bar">
+                <div class="contact-detail">
+                    <span class="contact-detail-icon">📧</span>
+                    <span>gaffarofficial3018@gmail.com</span>
+                </div>
+                <div class="contact-detail">
+                    <span class="contact-detail-icon">📍</span>
+                    <span>Dindigul, Tamil Nadu, India</span>
+                </div>
+            </div>
+            <p class="contact-subtitle">
+                Have a project in mind or just want to say hello? Fill out the form below and I'll get back to you.
+            </p>
+            <form class="contact-form" action="/contact" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Send Message ✉️</button>
+            </form>
+            <div class="contact-alt">
+                <p>Or reach me directly at</p>
+                <a href="mailto:gaffarofficial3018@gmail.com" class="contact-email">gaffarofficial3018@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">&copy; 2026 Mohammed Gaffar. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#work">Work</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
